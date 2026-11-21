@@ -1,0 +1,10 @@
+{
+  "metadata": {
+    "name": "demo-nginx"
+  },
+  "image": {
+    "image": "docker.io/library/nginx:1.25"
+  },
+  "log_path": "demo-nginx.log",
+  "linux": {}
+}

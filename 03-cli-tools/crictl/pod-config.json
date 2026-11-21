@@ -1,0 +1,10 @@
+{
+  "metadata": {
+    "name": "demo-sandbox",
+    "namespace": "default",
+    "attempt": 1,
+    "uid": "course-demo-sandbox-uid"
+  },
+  "log_directory": "/tmp",
+  "linux": {}
+}
